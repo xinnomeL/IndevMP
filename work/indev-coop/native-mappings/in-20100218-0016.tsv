@@ -1,0 +1,156 @@
+# Calamus Gen 2 projection onto in-20100223 (CC0)
+CLASS	net/minecraft/a/a/b/m	net/minecraft/a/a/b/n
+CLASS	net/minecraft/client/a/a/l	net/minecraft/client/a/a/m
+CLASS	net/minecraft/a/a/b/ah	net/minecraft/a/a/b/aj
+CLASS	net/minecraft/a/a/b/k	net/minecraft/a/a/b/l
+CLASS	net/minecraft/a/a/b/j	net/minecraft/a/a/b/k
+CLASS	net/minecraft/client/c/a/f	net/minecraft/client/c/a/g
+CLASS	net/minecraft/a/a/b/o	net/minecraft/a/a/b/p
+CLASS	net/minecraft/a/b/o	net/minecraft/a/b/p
+CLASS	net/minecraft/a/a/b/w	net/minecraft/a/a/b/y
+CLASS	net/minecraft/a/a/b/ad	net/minecraft/a/a/b/af
+CLASS	net/minecraft/a/a/b/ae	net/minecraft/a/a/b/ag
+CLASS	net/minecraft/a/a/b/y	net/minecraft/a/a/b/aa
+CLASS	net/minecraft/a/a/b/ag	net/minecraft/a/a/b/ai
+CLASS	net/minecraft/client/a/a/h	net/minecraft/client/a/a/i
+CLASS	net/minecraft/a/a/b/af	net/minecraft/a/a/b/ah
+CLASS	net/minecraft/a/a/b/x	net/minecraft/a/a/b/z
+CLASS	net/minecraft/client/a/a/k	net/minecraft/client/a/a/l
+CLASS	net/minecraft/a/a/b/g	net/minecraft/a/a/b/h
+CLASS	net/minecraft/a/c/a	net/minecraft/a/c/b
+CLASS	net/minecraft/a/a/b/n	net/minecraft/a/a/b/o
+CLASS	net/minecraft/a/a/b/ab	net/minecraft/a/a/b/ad
+CLASS	net/minecraft/client/c/a/g	net/minecraft/client/c/a/h
+CLASS	net/minecraft/a/c/b	net/minecraft/a/c/c
+CLASS	net/minecraft/a/a/b/h	net/minecraft/a/a/b/i
+CLASS	net/minecraft/a/a/b/ac	net/minecraft/a/a/b/ae
+CLASS	net/minecraft/a/a/b/a/b	net/minecraft/a/a/b/a/c
+CLASS	net/minecraft/client/c/a/c	net/minecraft/client/c/a/d
+CLASS	net/minecraft/a/a/b/z	net/minecraft/a/a/b/ab
+CLASS	net/minecraft/a/a/b/e	net/minecraft/a/a/b/f
+CLASS	net/minecraft/a/a/b/l	net/minecraft/a/a/b/m
+CLASS	net/minecraft/a/a/b/q	net/minecraft/a/a/b/r
+CLASS	net/minecraft/a/a/b/r	net/minecraft/a/a/b/t
+CLASS	net/minecraft/client/a/a/i	net/minecraft/client/a/a/j
+CLASS	net/minecraft/a/a/b/p	net/minecraft/a/a/b/q
+CLASS	net/minecraft/a/c/c	net/minecraft/a/c/e
+CLASS	net/minecraft/a/a/b/u	net/minecraft/a/a/b/w
+CLASS	net/minecraft/client/c/a/h	net/minecraft/client/c/a/i
+CLASS	net/minecraft/a/a/b/v	net/minecraft/a/a/b/x
+CLASS	net/minecraft/client/c/a/d	net/minecraft/client/c/a/e
+CLASS	net/minecraft/client/c/a/e	net/minecraft/client/c/a/f
+CLASS	net/minecraft/client/c/a/i	net/minecraft/client/c/a/j
+CLASS	net/minecraft/a/a/b/s	net/minecraft/a/a/b/u
+CLASS	net/minecraft/a/a/b/t	net/minecraft/a/a/b/v
+CLASS	net/minecraft/a/a/b/aa	net/minecraft/a/a/b/ac
+CLASS	net/minecraft/a/a/b/f	net/minecraft/a/a/b/g
+CLASS	net/minecraft/client/a/a/j	net/minecraft/client/a/a/k
+CLASS	net/minecraft/a/a/b/i	net/minecraft/a/a/b/j
+FIELD	net/minecraft/a/a/b/v	F	at	av
+FIELD	net/minecraft/a/c/a	Lnet/minecraft/a/d/b;	q	r
+FIELD	net/minecraft/a/a/b/v	F	ax	az
+FIELD	net/minecraft/a/c/a	F	D	E
+FIELD	net/minecraft/a/c/a	I	K	L
+FIELD	net/minecraft/a/b/d	I	ao	as
+FIELD	net/minecraft/a/c/a	F	n	o
+FIELD	net/minecraft/a/b/j	[I	ar	av
+FIELD	net/minecraft/a/b/o	I	ao	as
+FIELD	net/minecraft/a/a/b/v	F	aJ	aL
+FIELD	net/minecraft/a/a/b/v	Lnet/minecraft/a/a/b/m;	aB	aD
+FIELD	net/minecraft/a/c/a	Ljava/util/Random;	F	G
+FIELD	net/minecraft/a/b/c	I	ao	as
+FIELD	net/minecraft/a/b/i	I	an	ar
+FIELD	net/minecraft/a/c/a	F	A	B
+FIELD	net/minecraft/a/a/b/v	Lnet/minecraft/a/a/b/m;	ay	aA
+FIELD	net/minecraft/a/b/j	I	ao	as
+FIELD	net/minecraft/a/a/g	[S	N	O
+FIELD	net/minecraft/a/c/a	F	l	m
+FIELD	net/minecraft/a/c/a	Z	b	c
+FIELD	net/minecraft/a/a/g	Ljava/util/Random;	H	I
+FIELD	net/minecraft/a/c/a	Ljava/lang/String;	M	N
+FIELD	net/minecraft/a/a/b/v	Lnet/minecraft/a/a/d/c;	aA	aC
+FIELD	net/minecraft/a/b/h	[Lnet/minecraft/a/a/b/v;	ao	as
+FIELD	net/minecraft/a/a/b/l	Ljava/util/Random;	aD	aF
+FIELD	net/minecraft/a/c/a	F	j	k
+FIELD	net/minecraft/a/a/b/v	Lnet/minecraft/a/a/b/m;	aH	aJ
+FIELD	net/minecraft/a/a/b/v	Lnet/minecraft/a/a/b/m;	aC	aE
+FIELD	net/minecraft/a/c/e/a	Lnet/minecraft/a/c/e/b;	N	b
+FIELD	net/minecraft/a/c/a	I	L	M
+FIELD	net/minecraft/a/c/a	F	h	i
+FIELD	net/minecraft/a/c/a	Z	z	A
+FIELD	net/minecraft/a/b/a	[Lnet/minecraft/a/a/b/v;	ao	as
+FIELD	net/minecraft/a/a/g	I	I	J
+FIELD	net/minecraft/a/c/a	F	k	l
+FIELD	net/minecraft/a/b/l	[Lnet/minecraft/a/a/b/v;	ao	as
+FIELD	net/minecraft/a/a/b/v	F	au	aw
+FIELD	net/minecraft/a/a/b/v	[Z	aI	aK
+FIELD	net/minecraft/a/c/a	F	y	z
+FIELD	net/minecraft/a/a/b/v	F	av	ax
+FIELD	net/minecraft/a/c/a	I	J	K
+FIELD	net/minecraft/a/b/g	[Lnet/minecraft/a/a/b/v;	ao	as
+FIELD	net/minecraft/a/b/j	I	ap	at
+FIELD	net/minecraft/a/c/a	I	G	H
+FIELD	net/minecraft/a/c/a	Z	t	u
+FIELD	net/minecraft/a/c/a	F	p	q
+FIELD	net/minecraft/a/c/a	I	H	I
+FIELD	net/minecraft/a/c/a	Z	r	s
+FIELD	net/minecraft/a/c/a	F	x	y
+FIELD	net/minecraft/a/c/c/b	I	N	b
+FIELD	net/minecraft/a/c/c	F	N	b
+FIELD	net/minecraft/a/a/b/v	Lnet/minecraft/a/a/b/m;	aG	aI
+FIELD	net/minecraft/a/c/b	Lnet/minecraft/a/c/a;	N	b
+FIELD	net/minecraft/a/b/i	I	ao	as
+FIELD	net/minecraft/a/c/d/a	I	N	b
+FIELD	net/minecraft/a/a/b/l	I	aB	aD
+FIELD	net/minecraft/a/a/g	I	J	K
+FIELD	net/minecraft/a/c/a	I	I	J
+FIELD	net/minecraft/a/a/b/l	[I	aE	aG
+FIELD	net/minecraft/a/b/i	I	al	ap
+FIELD	net/minecraft/client/f/k	F	N	b
+FIELD	net/minecraft/a/c/a	F	d	e
+FIELD	net/minecraft/a/b/f	I	ao	as
+FIELD	net/minecraft/a/a/b/l	I	aC	aE
+FIELD	net/minecraft/a/b/j	[I	as	aw
+FIELD	net/minecraft/a/a/b/v	Lnet/minecraft/a/a/b/m;	aF	aH
+FIELD	net/minecraft/a/a/b/v	Lnet/minecraft/a/a/b/m;	aD	aF
+FIELD	net/minecraft/a/a/g	I	K	L
+FIELD	net/minecraft/a/a/g	S	M	N
+FIELD	net/minecraft/a/a/b/v	I	aq	as
+FIELD	net/minecraft/a/a/b/a/b	[Lnet/minecraft/a/b/k;	a	e
+FIELD	net/minecraft/a/b/j	I	aq	au
+FIELD	net/minecraft/a/b/i	I	am	aq
+FIELD	net/minecraft/a/a/b/v	F	as	au
+FIELD	net/minecraft/a/c/a	F	o	p
+FIELD	net/minecraft/a/a/b/v	Lnet/minecraft/a/a/b/m;	aE	aG
+FIELD	net/minecraft/a/c/a	Z	s	t
+FIELD	net/minecraft/a/a/g	Lnet/minecraft/a/a/h;	L	M
+FIELD	net/minecraft/a/c/a	F	g	h
+FIELD	net/minecraft/a/c/a	F	N	b
+FIELD	net/minecraft/a/c/a	F	m	n
+FIELD	net/minecraft/a/a/b/v	F	az	aB
+FIELD	net/minecraft/a/c/a	F	w	x
+FIELD	net/minecraft/a/c/a	F	C	D
+FIELD	net/minecraft/a/a/b/v	I	ar	at
+FIELD	net/minecraft/a/c/a	F	u	v
+FIELD	net/minecraft/a/b/g	F	ap	at
+FIELD	net/minecraft/a/a/g	[I	P	Q
+FIELD	net/minecraft/a/c/a	F	f	g
+FIELD	net/minecraft/a/b/a	I	ap	at
+FIELD	net/minecraft/a/c/a	F	v	w
+FIELD	net/minecraft/a/b/g	I	aq	au
+FIELD	net/minecraft/a/c/a	F	e	f
+FIELD	net/minecraft/a/a/g	[I	O	P
+FIELD	net/minecraft/a/c/a	F	B	C
+FIELD	net/minecraft/a/a/b/v	F	aw	ay
+FIELD	net/minecraft/a/c/a	Lnet/minecraft/a/a/g;	c	d
+FIELD	net/minecraft/a/c/a	Z	E	F
+FIELD	net/minecraft/a/c/a	F	i	j
+FIELD	net/minecraft/a/a/b/v	F	aK	aM
+METHOD	net/minecraft/client/c/a/i	()V	d_	e_
+METHOD	net/minecraft/a/c/a	()Z	f_	d
+METHOD	net/minecraft/a/a/b/af	(I)Z	c	b
+METHOD	net/minecraft/client/c/a/i	()V	c_	d_
+METHOD	net/minecraft/a/a/b/v	(I)Lnet/minecraft/a/a/b/v;	d	c
+METHOD	net/minecraft/client/c/i	()V	e_	f_
+METHOD	net/minecraft/a/c/a	()F	d	c_
+METHOD	net/minecraft/a/a/b/ab	(I)Z	c	b

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "coop.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": ["ClientHooks", "WorldHooks", "RendererHooks", "NameplateHooks", "EarlySkinHooks", "TitleHooks", "PauseHooks", "InventoryHooks", "ChatHooks", "ScreenHooks", "DeathHooks", "LivingHooks", "ChunkOrderHooks", "ChunkRebuildOrderHooks"],
+  "injectors": {"defaultRequire": 1}
+}
+

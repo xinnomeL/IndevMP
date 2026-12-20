@@ -1,0 +1,117 @@
+{
+  "20091223-1459": {
+    "client": "indevmp-client-0.33.3-20091223-1459.jar",
+    "prism": "IndevMP-Prism-0.33.3-20091223-1459.zip",
+    "server": "indevmp-server-0.33.3-20091223-1459.jar"
+  },
+  "20091231-2255": {
+    "client": "indevmp-client-0.33.3-20091231-2255.jar",
+    "prism": "IndevMP-Prism-0.33.3-20091231-2255.zip",
+    "server": "indevmp-server-0.33.3-20091231-2255.jar"
+  },
+  "20100104-2258": {
+    "client": "indevmp-client-0.33.3-20100104-2258.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100104-2258.zip",
+    "server": "indevmp-server-0.33.3-20100104-2258.jar"
+  },
+  "20100110": {
+    "client": "indevmp-client-0.33.3-20100110.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100110.zip",
+    "server": "indevmp-server-0.33.3-20100110.jar"
+  },
+  "20100124-2310": {
+    "client": "indevmp-client-0.33.3-20100124-2310.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100124-2310.zip",
+    "server": "indevmp-server-0.33.3-20100124-2310.jar"
+  },
+  "20100125": {
+    "client": "indevmp-client-0.33.3-20100125.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100125.zip",
+    "server": "indevmp-server-0.33.3-20100125.jar"
+  },
+  "20100128-2304": {
+    "client": "indevmp-client-0.33.3-20100128-2304.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100128-2304.zip",
+    "server": "indevmp-server-0.33.3-20100128-2304.jar"
+  },
+  "20100129-1452": {
+    "client": "indevmp-client-0.33.3-20100129-1452.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100129-1452.zip",
+    "server": "indevmp-server-0.33.3-20100129-1452.jar"
+  },
+  "20100130": {
+    "client": "indevmp-client-0.33.3-20100130.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100130.zip",
+    "server": "indevmp-server-0.33.3-20100130.jar"
+  },
+  "20100131-2244": {
+    "client": "indevmp-client-0.33.3-20100131-2244.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100131-2244.zip",
+    "server": "indevmp-server-0.33.3-20100131-2244.jar"
+  },
+  "20100201-0025": {
+    "client": "indevmp-client-0.33.3-20100201-0025.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100201-0025.zip",
+    "server": "indevmp-server-0.33.3-20100201-0025.jar"
+  },
+  "20100201-2227": {
+    "client": "indevmp-client-0.33.3-20100201-2227.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100201-2227.zip",
+    "server": "indevmp-server-0.33.3-20100201-2227.jar"
+  },
+  "20100202-2330": {
+    "client": "indevmp-client-0.33.3-20100202-2330.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100202-2330.zip",
+    "server": "indevmp-server-0.33.3-20100202-2330.jar"
+  },
+  "20100206-2103": {
+    "client": "indevmp-client-0.33.3-20100206-2103.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100206-2103.zip",
+    "server": "indevmp-server-0.33.3-20100206-2103.jar"
+  },
+  "20100207-1101": {
+    "client": "indevmp-client-0.33.3-20100207-1101.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100207-1101.zip",
+    "server": "indevmp-server-0.33.3-20100207-1101.jar"
+  },
+  "20100207-1703": {
+    "client": "indevmp-client-0.33.3-20100207-1703.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100207-1703.zip",
+    "server": "indevmp-server-0.33.3-20100207-1703.jar"
+  },
+  "20100212-1210": {
+    "client": "indevmp-client-0.33.3-20100212-1210.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100212-1210.zip",
+    "server": "indevmp-server-0.33.3-20100212-1210.jar"
+  },
+  "20100212-1622": {
+    "client": "indevmp-client-0.33.3-20100212-1622.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100212-1622.zip",
+    "server": "indevmp-server-0.33.3-20100212-1622.jar"
+  },
+  "20100213": {
+    "client": "indevmp-client-0.33.3-20100213.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100213.zip",
+    "server": "indevmp-server-0.33.3-20100213.jar"
+  },
+  "20100214": {
+    "client": "indevmp-client-0.33.3-20100214.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100214.zip",
+    "server": "indevmp-server-0.33.3-20100214.jar"
+  },
+  "20100218-0016": {
+    "client": "indevmp-client-0.33.3-20100218-0016.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100218-0016.zip",
+    "server": "indevmp-server-0.33.3-20100218-0016.jar"
+  },
+  "20100219": {
+    "client": "indevmp-client-0.33.3-20100219.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100219.zip",
+    "server": "indevmp-server-0.33.3-20100219.jar"
+  },
+  "20100223": {
+    "client": "indevmp-client-0.33.3-20100223.jar",
+    "prism": "IndevMP-Prism-0.33.3-20100223.zip",
+    "server": "indevmp-server-0.33.3-20100223.jar"
+  }
+}
